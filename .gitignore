@@ -13,3 +13,4 @@ application-local.yml
 *.key
 .DS_Store
 Thumbs.db
+target/ _respaldo*/
