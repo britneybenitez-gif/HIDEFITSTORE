@@ -1,0 +1,34 @@
+/* Dashboard — HideFit */
+.hero{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;justify-content:space-between;min-height:185px;padding:32px 36px;border-radius:var(--radius);background:linear-gradient(120deg,#2b195d,#5133a2);color:white;margin-bottom:24px;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;right:-75px;bottom:-145px;width:400px;height:240px;border:30px solid var(--mint);border-radius:50%;transform:rotate(-18deg);opacity:.8;z-index:-1}
+.hero>div:first-child{max-width:66%;z-index:1}
+.hero .eyebrow{color:#89f2df}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3rem);margin-bottom:8px}
+.hero p{color:#e7dff9;margin:0}
+.hero-photo{position:absolute;inset:0 0 0 55%;background:linear-gradient(90deg,#4c2f93 0%,transparent 35%),url("../img/athletes.webp") center 40%/cover no-repeat;z-index:-1;opacity:.88}
+.panel,.metric,.product{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.panel{padding:22px;margin-bottom:20px;min-width:0;overflow-x:auto;scroll-margin-top:18px}
+.panel h2{margin-bottom:14px}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:16px;margin:20px 0}
+.metric{display:flex;align-items:center;gap:13px;padding:19px;min-height:105px}
+.metric-icon{display:grid;place-items:center;background:#eee7ff;color:var(--primary);font-size:23px;font-weight:800;flex:0 0 44px;height:44px;border-radius:13px}
+.metric .muted{display:block;font-size:.82rem}
+.metric strong{display:block;font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.25;overflow-wrap:anywhere;letter-spacing:-.04em}
+.quick-actions{display:flex;gap:12px;flex-wrap:wrap}
+.tabs{margin:20px 0}
+.session{font-size:.82rem}
+.shop-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.shop-head h2{margin:0}
+.shop-head input[type=search]{max-width:300px}
+.chart{display:grid;gap:15px}
+.chart-label{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;margin-bottom:6px}
+.bar-track{height:12px;background:#eeeaf8;border-radius:8px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#7651d6,#20c9aa);border-radius:8px}
+.chart-row{min-width:0}
+
+/* Gráficos nativos: HTML aporta el valor, CSS define su apariencia. */
+progress.bar-track{display:block;width:100%;height:12px;border:0;appearance:none;-webkit-appearance:none;background:#eeeaf8;border-radius:8px;overflow:hidden}
+progress.bar-track::-webkit-progress-bar{background:#eeeaf8;border-radius:8px}
+progress.bar-track::-webkit-progress-value{background:linear-gradient(90deg,#7651d6,#20c9aa);border-radius:8px}
+progress.bar-track::-moz-progress-bar{background:linear-gradient(90deg,#7651d6,#20c9aa);border-radius:8px}

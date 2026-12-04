@@ -1,0 +1,12 @@
+/* Punto de entrada; conserva el orden original de la cascada. */
+@import url("base.css");
+@import url("navegacion.css");
+@import url("dashboard.css");
+@import url("formularios.css");
+@import url("catalogo.css");
+@import url("checkout.css");
+@import url("tablas.css");
+@import url("autenticacion.css");
+@import url("utilidades.css");
+@import url("responsive.css");
+@import url("administracion.css");

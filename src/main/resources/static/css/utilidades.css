@@ -1,0 +1,4 @@
+/* Utilidades — HideFit */
+.period-form{max-width:420px}
+.period-form label{flex:1}
+.product[hidden],tr[hidden],[hidden]{display:none!important}

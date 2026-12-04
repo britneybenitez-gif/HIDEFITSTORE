@@ -1,0 +1,12 @@
+/* Tablas — HideFit */
+.item{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item p{margin:3px 0}
+.item>div:last-child{min-width:0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:.85rem;text-align:left}
+th{background:#f0edf8;color:#625a79;font-size:.72rem;text-transform:uppercase;letter-spacing:.035em;white-space:nowrap}
+td,th{padding:13px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+td form{margin:5px 0}
+td button{font-size:.78rem;padding:7px 10px}
+tbody tr:hover{background:#faf9ff}
+hr{border:0;border-top:1px solid var(--line)}

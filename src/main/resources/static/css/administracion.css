@@ -1,0 +1,14 @@
+/* Administracion — HideFit */
+.product-admin-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(260px,1fr);gap:20px;align-items:start}
+.product-admin-grid td small{display:block}
+.product-admin-grid .thumb{width:42px;height:42px}
+.product-admin-grid table{font-size:.78rem}
+.product-admin-grid td,.product-admin-grid th{padding:10px 7px}
+.product-admin-grid .panel>input{margin-top:14px}
+@media(max-width:1250px){.product-admin-grid{grid-template-columns:1fr}}
+.table-scroll{overflow-x:auto;max-width:100%}
+.table-scroll td details{min-width:110px;margin-bottom:6px}
+.table-scroll td details[open]{min-width:215px}
+.table-scroll summary{cursor:pointer;list-style:none}
+.table-scroll td form{margin-top:6px}
+.table-scroll td small{display:block}

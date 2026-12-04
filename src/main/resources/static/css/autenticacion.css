@@ -1,0 +1,25 @@
+/* Autenticacion — HideFit */
+.login-page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;background:radial-gradient(ellipse at 100% 0%,#d9f9f2,transparent 36%),#f4f1fc}
+.auth-hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(160deg,#30205c,#261344);color:white;min-height:100%;display:flex;align-items:flex-end;padding:clamp(30px,5vw,70px)}
+.auth-photo{position:absolute;inset:0 0 30%;background:linear-gradient(0deg,#30205c 0%,transparent 45%),url("../img/athletes.webp") center top/cover no-repeat;z-index:-1}
+.auth-hero:after{content:"";position:absolute;width:520px;height:180px;border:28px solid var(--mint);border-radius:50%;left:-200px;bottom:-125px;transform:rotate(18deg);z-index:-1}
+.auth-copy{max-width:510px}
+.auth-copy .eyebrow{color:#8ef2df}
+.auth-copy h1{font-size:clamp(2.1rem,4vw,3.6rem);color:white}
+.auth-copy em{color:#66e5d0;font-style:normal}
+.auth-copy p{color:#e6dcfa}
+.feature{display:flex;align-items:center;gap:13px;margin:16px 0}
+.feature>span{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#ffffff20;font-size:23px}
+.feature small{display:block;color:#d9cdee}
+.auth-main{display:grid;place-items:center;padding:35px 25px}
+.login-card{background:white;border:1px solid var(--line);border-radius:26px;padding:clamp(24px,4vw,45px);width:100%;max-width:520px;box-shadow:0 16px 55px #2d1a6618}
+.login-card .brand{margin-bottom:32px}
+.login-card h1{font-size:2rem}
+.login-card .checkout-form button{min-height:45px}
+.password-wrap{display:flex;gap:6px}
+.password-wrap input{flex:1}
+.password-wrap button{min-height:0!important;padding:8px 12px}
+.separator{text-align:center;font-size:.83rem;color:var(--muted);display:flex;align-items:center;gap:12px;margin:22px 0 8px}
+.separator:before,.separator:after{content:"";height:1px;flex:1;background:var(--line)}
+.auth-footer{font-size:.78rem;text-align:center;margin:22px 0 0}
+.login-card>.button{margin-top:15px}

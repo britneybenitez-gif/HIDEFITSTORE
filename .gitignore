@@ -1,0 +1,15 @@
+target/
+*.class
+*.log
+.env
+.env.*
+application-local.properties
+application-local.yml
+.idea/
+.vscode/
+*.iml
+*.pem
+*.ppk
+*.key
+.DS_Store
+Thumbs.db

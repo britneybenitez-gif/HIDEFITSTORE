@@ -1,0 +1,34 @@
+/* Formularios — HideFit */
+.button,button{font:inherit;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(120deg,var(--primary),#6036c7);color:white;border:1px solid transparent;border-radius:11px;padding:11px 17px;cursor:pointer;text-align:center;line-height:1.35;transition:filter .15s,transform .15s;text-decoration:none;white-space:normal}
+button:hover,.button:hover{filter:brightness(1.08);text-decoration:none}
+button:active,.button:active{transform:translateY(1px)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.secondary{background:#eee8fb;color:var(--primary);border-color:#e4dbf8}
+.outline{background:white;color:#087e6a;border-color:#24bba4}
+.danger{background:#fce7ea;color:#a32240;border-color:#f9d3db}
+.full{width:100%;margin-top:8px}
+.tag{display:inline-flex;align-items:center;background:#eee7fb;color:var(--primary-dark);padding:4px 10px;border-radius:20px;font-size:.73rem;font-weight:750;line-height:1.4}
+.tag.good,.stock-good{background:var(--mint-light);color:#07684e}
+.tag.warning,.stock-out{background:#fce4e9;color:#a32240}
+.stock-good,.stock-out{display:inline-block;font-size:.78rem;font-weight:700;padding:4px 9px;border-radius:8px;margin-bottom:8px}
+.disabled-label{display:block;color:var(--muted);font-size:.85rem}
+.price{color:var(--primary-dark);font-weight:850;font-size:1.35rem;letter-spacing:-.035em}
+label{display:flex;flex-direction:column;gap:6px;font-size:.83rem;font-weight:650;min-width:0}
+input,select,textarea{font:inherit;color:var(--ink);background:white;border:1px solid #d9d5e9;border-radius:9px;padding:10px 12px;width:100%;min-width:0;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--violet);box-shadow:0 0 0 3px #7654d41a}
+button:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+input[type=radio],input[type=checkbox]{width:auto;accent-color:var(--primary)}
+input[type=number]{min-width:64px}
+textarea{resize:vertical}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.fields .wide{grid-column:1/-1}
+.inline-form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;margin:10px 0}
+.inline-form label{flex:1 1 125px}
+.inline-form>select{flex:1 1 140px}
+.inline-form>input[type=number]{max-width:100px}
+.checkout-form{display:grid;gap:16px;margin:16px 0}
+.notice,.success,.error{padding:13px 16px;border-radius:11px;margin:12px 0;font-size:.88rem}
+.notice{background:#eee8fb;color:var(--primary-dark);border:1px solid #e1d6fa}
+.success{background:var(--mint-light);color:#07684e}
+.error{background:#fce4e9;color:#a32240}
+.notice p{margin:5px 0 0}
